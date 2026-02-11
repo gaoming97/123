@@ -1,0 +1,11 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "agent": "./deepagents_agent.py:agent",
+    "photo-gen": "./photo_gen_agent.py:agent",
+    "general": "./deepagents_general.py:agent"
+  },
+  "env": ".env"
+}

@@ -1,0 +1,62 @@
+{
+  "joinai-jina": {
+    "command": "npx",
+    "transport": "stdio",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "http://127.0.0.1:7803/mcp",
+      "--allow-http"
+    ]
+  },
+  "joinai-serper": {
+    "command": "npx",
+    "transport": "stdio",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "http://127.0.0.1:7801/mcp",
+      "--allow-http"
+    ]
+  },
+  "joinai-serpapi": {
+    "command": "npx",
+    "transport": "stdio",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "http://127.0.0.1:7802/mcp",
+      "--allow-http"
+    ]
+  },
+  "joinai-tavily": {
+    "command": "npx",
+    "transport": "stdio",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "http://127.0.0.1:7804/mcp",
+      "--allow-http"
+    ]
+  },
+  "joinai-baidu": {
+    "command": "npx",
+    "transport": "stdio",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "http://127.0.0.1:7805/mcp",
+      "--allow-http"
+    ]
+  },
+  "joinai-duckduckgo": {
+    "command": "npx",
+    "transport": "stdio",
+    "args": [
+      "-y",
+      "mcp-remote",
+      "http://127.0.0.1:7806/mcp",
+      "--allow-http"
+    ]
+  }
+}
